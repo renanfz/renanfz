@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="./banner-node.png" width="100%" alt="Banner com ondas de pontos verdes" />
+  <img src="./node.webp" width="7%" alt="Banner com ondas de pontos verdes" />
 </div>
 
-&#x20;\<p align="center">   Desenvolvimento de Software · Aplicações Web \</p>
+<p align="center">   Desenvolvimento de Software · Aplicações Web \</p>
+
+
 
 ---
 
