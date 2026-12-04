@@ -2,7 +2,6 @@
   <img src="./renan-readme-banner-final2.png" width="80%" alt="Banner com ondas de pontos verdes" />
 </div>
 
-<br>
 
 ## Sobre
 
