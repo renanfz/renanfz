@@ -1,30 +1,44 @@
 <div align="center">
-  <img src="./renan-readme-banner-final2.png" width="70%" alt="Banner com ondas de pontos verdes" />
+  <img src="./renan-readme-banner-final2.png" width="80%" alt="Banner com ondas de pontos verdes" />
 </div>
----
+
+<br>
 
 ## Sobre
 
 Estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de aplicações web.
+Trabalho principalmente com React e TypeScript, também desenvolvendo soluções no backend com Node.js, APIs REST e PostgreSQL. 
 
-Trabalho principalmente com React e TypeScript, também desenvolvendo soluções no backend com Node.js, APIs REST e PostgreSQL.
-
+<br>
+ 
 ## Tecnologias
 
 **Frontend**
 
-\<p>   \<img src="[https://cdn.simpleicons.org/react/808080](https://cdn.simpleicons.org/react/808080)" height="18" alt="React" /> React \&nbsp;   \<img src="[https://cdn.simpleicons.org/typescript/808080](https://cdn.simpleicons.org/typescript/808080)" height="18" alt="TypeScript" /> TypeScript \&nbsp;   \<img src="[https://cdn.simpleicons.org/javascript/808080](https://cdn.simpleicons.org/javascript/808080)" height="18" alt="JavaScript" /> JavaScript \&nbsp;   \<img src="[https://cdn.simpleicons.org/tailwindcss/808080](https://cdn.simpleicons.org/tailwindcss/808080)" height="18" alt="Tailwind CSS" /> Tailwind CSS \</p>
+<p>   <img src="https://cdn.simpleicons.org/react/808080" height="18" alt="React" /> React &nbsp;   <img src="https://cdn.simpleicons.org/typescript/808080" height="18" alt="TypeScript" /> TypeScript &nbsp;   <img src="https://cdn.simpleicons.org/javascript/808080" height="18" alt="JavaScript" /> JavaScript &nbsp;   <img src="https://cdn.simpleicons.org/tailwindcss/808080" height="18" alt="Tailwind CSS" /> Tailwind CSS
+</p>
+
+<br>
 
 **Backend & Database**
 
-\<p>   \<img src="[https://cdn.simpleicons.org/nodedotjs/808080](https://cdn.simpleicons.org/nodedotjs/808080)" height="18" alt="Node.js" /> Node.js \&nbsp;   \<img src="[https://cdn.simpleicons.org/fastify/808080](https://cdn.simpleicons.org/fastify/808080)" height="18" alt="Fastify" /> Fastify \&nbsp;   \<img src="[https://cdn.simpleicons.org/postgresql/808080](https://cdn.simpleicons.org/postgresql/808080)" height="18" alt="PostgreSQL" /> PostgreSQL \&nbsp;   \<img src="[https://cdn.simpleicons.org/prisma/808080](https://cdn.simpleicons.org/prisma/808080)" height="18" alt="Prisma" /> Prisma \</p>
+<p>
+  <img src="https://cdn.simpleicons.org/nodedotjs/808080" height="18" alt="Node.js" /> Node.js &nbsp;
+  <img src="https://cdn.simpleicons.org/fastify/808080" height="18" alt="Fastify" /> Fastify &nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/808080" height="18" alt="PostgreSQL" /> PostgreSQL &nbsp;
+  <img src="https://cdn.simpleicons.org/prisma/808080" height="18" alt="Prisma" /> Prisma
+</p>
+
+<br>
 
 **Tools**
 
-\<p>
-&#x20; \<img src="[https://cdn.simpleicons.org/git/808080](https://cdn.simpleicons.org/git/808080)" height="18" alt="Git" /> Git \&nbsp;
-&#x20; \<img src="[https://cdn.simpleicons.org/github/808080](https://cdn.simpleicons.org/github/808080)" height="18" alt="GitHub" /> GitHub
-\</p>
+<p>
+  <img src="https://cdn.simpleicons.org/git/808080" height="18" alt="Git" /> Git &nbsp;
+  <img src="https://cdn.simpleicons.org/github/808080" height="18" alt="GitHub" /> GitHub
+</p>
+
+<br><br/>
 
 ## Projetos em destaque
 
@@ -36,6 +50,8 @@ Aplicação web para gerenciamento de rotas e acompanhamento de entregas, com vi
 
 [Repositório](https://github.com/renanfz/deliverys) · [Demonstração](https://renanfz.github.io/rotab-deliverys)
 
+<br>
+
 ### Veilig — Agendamento Automotivo
 
 Aplicação web para agendamento de serviços de manutenção automotiva, com frontend e backend próprios. Primeira versão funcional, atualmente recebendo melhorias incrementais.
@@ -43,6 +59,8 @@ Aplicação web para agendamento de serviços de manutenção automotiva, com fr
 `React` `TypeScript` `Fastify` `Prisma` `PostgreSQL`
 
 [Repositório](https://github.com/renanfz/veilig)
+
+<br>
 
 ---
 
