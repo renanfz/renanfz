@@ -1,11 +1,6 @@
 <div align="center">
-  <img src="./node.webp" width="7%" alt="Banner com ondas de pontos verdes" />
+  <img src="./renan-readme-banner-final2.png" width="70%" alt="Banner com ondas de pontos verdes" />
 </div>
-
-<p align="center">   Desenvolvimento de Software · Aplicações Web \</p>
-
-
-
 ---
 
 ## Sobre
