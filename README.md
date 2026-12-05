@@ -51,9 +51,13 @@ Aplicação web para gerenciamento de rotas e acompanhamento de entregas, com vi
 
 <br>
 
-### Veilig — Agendamento Automotivo
+### Veilig — Agendamento de Revisão de Motos
 
-Aplicação web para agendamento de serviços de manutenção automotiva, com frontend e backend próprios. Primeira versão funcional, atualmente recebendo melhorias incrementais.
+Aplicação web full-stack para agendar serviços de manutenção de motos, com
+controle de conflito de horários: o banco impede reservas duplicadas no mesmo
+slot, mesmo com requisições simultâneas.
+
+Primeira versão funcional, em evolução contínua.
 
 `React` `TypeScript` `Fastify` `Prisma` `PostgreSQL`
 
@@ -67,3 +71,12 @@ Aplicação web para agendamento de serviços de manutenção automotiva, com fr
 
 [LinkedIn](LINK_DO_LINKEDIN) · [Portfólio](https://renanfz.github.io/renan.dev)
 
+## Contato
+
+<a href="https://www.linkedin.com/in/renanfz">
+  <img src="https://cdn.simpleicons.org/googlechrome/808080" height="18" alt="LinkedIn" /> LinkedIn
+</a>
+&nbsp;·&nbsp;
+<a href="https://renanfz.github.io/renan.dev">
+  <img src="https://cdn.simpleicons.org/vite/808080" height="18" alt="Portfólio" /> Portfólio
+</a>
