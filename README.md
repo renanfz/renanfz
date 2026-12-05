@@ -1,12 +1,13 @@
 <div align="center">
-  <img src="./renan-readme-banner-final2.png" width="80%" alt="Banner com ondas de pontos verdes" />
+  <img src="./renan-readme-banner-final2.png" width="80%" alt="Banner de apresentação" />
 </div>
 
 
 ## Sobre
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de aplicações web.
-Trabalho principalmente com React e TypeScript, também desenvolvendo soluções no backend com Node.js, APIs REST e PostgreSQL. 
+Estudante de Análise e Desenvolvimento de Sistemas. Construo aplicações web
+full-stack com React, TypeScript, Node.js (Fastify) e PostgreSQL.
+Busco estágio em desenvolvimento e estou a outras ares
 
 <br>
  
@@ -24,32 +25,13 @@ Trabalho principalmente com React e TypeScript, também desenvolvendo soluções
 <p>
   <img src="https://cdn.simpleicons.org/nodedotjs/808080" height="18" alt="Node.js" /> Node.js &nbsp;
   <img src="https://cdn.simpleicons.org/fastify/808080" height="18" alt="Fastify" /> Fastify &nbsp;
-  <img src="https://cdn.simpleicons.org/postgresql/808080" height="18" alt="PostgreSQL" /> PostgreSQL &nbsp;
   <img src="https://cdn.simpleicons.org/prisma/808080" height="18" alt="Prisma" /> Prisma
+  <img src="https://cdn.simpleicons.org/postgresql/808080" height="18" alt="PostgreSQL" /> PostgreSQL &nbsp;
 </p>
 
 <br>
-
-**Tools**
-
-<p>
-  <img src="https://cdn.simpleicons.org/git/808080" height="18" alt="Git" /> Git &nbsp;
-  <img src="https://cdn.simpleicons.org/github/808080" height="18" alt="GitHub" /> GitHub
-</p>
-
-<br><br/>
 
 ## Projetos em destaque
-
-### Rota B — Controle de Entregas
-
-Aplicação web para gerenciamento de rotas e acompanhamento de entregas, com visualização de paradas e atualização dos status de cada entrega.
-
-`React` `TypeScript` `Tailwind CSS` `REST API`
-
-[Repositório](https://github.com/renanfz/deliverys) · [Demonstração](https://renanfz.github.io/rotab-deliverys)
-
-<br>
 
 ### Veilig — Agendamento de Revisão de Motos
 
@@ -57,11 +39,21 @@ Aplicação web full-stack para agendar serviços de manutenção de motos, com
 controle de conflito de horários: o banco impede reservas duplicadas no mesmo
 slot, mesmo com requisições simultâneas.
 
-Primeira versão funcional, em evolução contínua.
+Em desenvolvimento: Sessão do usuário
 
 `React` `TypeScript` `Fastify` `Prisma` `PostgreSQL`
 
-[Repositório](https://github.com/renanfz/veilig)
+[Repositório](https://github.com/renanfz/veilig) · [Demonstração](https://veilig-1.onrender.com/)
+
+<br>
+
+### Rota B — Controle de Entregas
+
+Aplicação web para gerenciamento de rotas e acompanhamento de entregas, com visualização de paradas e atualização dos status de cada entrega.
+
+`React` `TypeScript` `Tailwind CSS` `REST API`
+
+[Repositório](https://github.com/renanfz/deliverys)  ·  [Demonstração](https://renanfz.github.io/rotab-deliverys)
 
 <br>
 
@@ -69,14 +61,5 @@ Primeira versão funcional, em evolução contínua.
 
 ## Contato
 
-[LinkedIn](LINK_DO_LINKEDIN) · [Portfólio](https://renanfz.github.io/renan.dev)
+[LinkedIn](https://www.linkedin.com/in/renanfz) · [Portfólio](https://renanfz.github.io/renan.dev)
 
-## Contato
-
-<a href="https://www.linkedin.com/in/renanfz">
-  <img src="https://cdn.simpleicons.org/googlechrome/808080" height="18" alt="LinkedIn" /> LinkedIn
-</a>
-&nbsp;·&nbsp;
-<a href="https://renanfz.github.io/renan.dev">
-  <img src="https://cdn.simpleicons.org/vite/808080" height="18" alt="Portfólio" /> Portfólio
-</a>
