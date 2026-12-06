@@ -7,7 +7,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas. Construo aplicações web
 full-stack com React, TypeScript, Node.js (Fastify) e PostgreSQL.
-Busco estágio em desenvolvimento web ou engenharia de dados.
+Busco estágio em desenvolvimento ou engenharia de dados.
 
 <br>
  
